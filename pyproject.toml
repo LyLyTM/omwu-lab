@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omwu-lab"
+version = "0.1.0"
+description = "Mo phong best-iterate cua OMWU theo chieu: chung nhan 3x3 log-pit, so sanh MWU/OGDA/reflected gradient/restart, tim kiem doi khang"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["omwu_lab"]
